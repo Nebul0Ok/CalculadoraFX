@@ -1,0 +1,81 @@
+.button{
+    -fx-font-size:40px;
+    -fx-background-color: #4657a3;
+    -fx-text-fill: #9edfcc;
+    -fx-background-radius:25;
+    -fx-border-radius:50;
+}
+.button:hover{
+    -fx-background-color:#e3cdd1;
+    -fx-text-fill: #4657a3;
+}
+
+.label{
+    -fx-font-size:40;
+}
+
+#btnResultado{
+    -fx-background-color:#bd2d2d;
+    -fx-text-fill: #e3cdd1;
+    -fx-font-size:30px;
+}
+
+#btnResultado:hover{
+    -fx-background-color:#e3cdd1;
+    -fx-text-fill: #bd2d2d;
+    -fx-font-size:30px;
+}
+
+#btnMais{
+    -fx-padding: 25 25 25 30;
+    -fx-background-color:#985959;
+    -fx-text-fill: #e3cdd1;
+    -fx-font-size:30px;
+}
+
+#btnMais:hover{
+    -fx-background-color:#e3cdd1;
+    -fx-text-fill: #985959;
+    -fx-font-size:30px;
+}
+
+
+
+#btnVezes{
+    -fx-background-color:#4d2076;
+    -fx-padding: 25 25 25 35;
+    -fx-text-fill: #e3cdd1;
+    -fx-font-size:30px;
+}
+
+#btnVezes:hover{
+    -fx-background-color:#e3cdd1;
+    -fx-text-fill: #4d2076;
+    -fx-font-size:30px;
+}
+
+#btnMenos{
+    -fx-background-color:#246a6f;
+    -fx-padding: 25 25 25 35;
+    -fx-text-fill: #e3cdd1;
+    -fx-font-size:30px;
+}
+
+#btnMenos:hover{
+    -fx-background-color:#e3cdd1;
+    -fx-text-fill: #246a6f;
+    -fx-font-size:30px;
+}
+
+#btnDivisao{
+    -fx-background-color:#4d8713;
+    -fx-padding: 25 25 25 35;
+    -fx-text-fill: #e3cdd1;
+    -fx-font-size:30px;
+}
+
+#btnDivisao:hover{
+    -fx-background-color:#e3cdd1;
+    -fx-text-fill: #4d8713;
+    -fx-font-size:30px;
+}
